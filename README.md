@@ -41,5 +41,3 @@ Previous downloads won't update automatically. Download the new HTML file when a
 ## About this repository
 
 This repository contains the **public download files**. Development history and working versions are maintained separately in a private repository.
-
-**Please note:** Anyone who downloads the HTML can inspect or modify their own copy. Because the download files are committed here, GitHub also exposes their public commit history. Future releases can be switched to GitHub Release attachments if keeping version history out of ordinary public Git history becomes important.
